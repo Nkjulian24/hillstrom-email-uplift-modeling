@@ -140,6 +140,7 @@ hillstrom-email-uplift-modeling/
 │
 ├── notebooks/
 │   └── uplift_modeling.ipynb
+**Notebook:**[Hillstrom Email Marketing - Uplift Modelling](https://github.com/Nkjulian24/hillstrom-email-uplift-modeling/blob/main/Hillstrom%20Email%20Marketing%20-%20Uplift%20Modelling.ipynb)
 │
 ├── outputs/
 │   ├── uplift_decile_table.csv
