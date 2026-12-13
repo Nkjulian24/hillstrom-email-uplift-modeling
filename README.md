@@ -150,6 +150,9 @@ hillstrom-email-uplift-modeling/
 └── requirements.txt
 ```
 
+**Notebook:**[Hillstrom Email Marketing - Uplift Modelling](https://github.com/Nkjulian24/hillstrom-email-uplift-modeling/blob/main/Hillstrom%20Email%20Marketing%20-%20Uplift%20Modelling.ipynb)
+
+
 ## Limitations
 
 - Individual customer treatment effects cannot be directly observed because each customer belongs to either the treatment or control group.
